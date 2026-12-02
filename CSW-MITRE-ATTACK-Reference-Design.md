@@ -473,9 +473,9 @@ Align CSW retention with **SIEM/ISO/internal policy**. Federal-style programs of
 
 ## Appendix B — Related Frameworks
 
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — control families that overlap SI-4, AU, IR.  
-- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) — ZTA segmentation rationale.  
-- [FedRAMP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FedRAMP/CSW-FedRAMP-Technical-Runbook.md) — federal continuous monitoring overlays.  
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — control families that overlap SI-4, AU, IR.  
+- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) — ZTA segmentation rationale.  
+- [FedRAMP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FedRAMP/CSW-FedRAMP-Reference-Design.md) — federal continuous monitoring overlays.  
 
 
 - [UK NCSC CAF v3.2](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/UK-NCSC-CAF/caf-mapping.md) — technique coverage is the reuse path for CAF C2.
@@ -494,4 +494,4 @@ Align CSW retention with **SIEM/ISO/internal policy**. Federal-style programs of
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
